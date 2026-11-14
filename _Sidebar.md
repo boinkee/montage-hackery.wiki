@@ -3,7 +3,7 @@ Overview:
 
 Basics:
 - [[Linux]]
-- [[U-Boot]]
+- [U-Boot](u-boot.md)
 
 Other:
 - [[WinStbUpgrader]]
