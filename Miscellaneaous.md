@@ -1,0 +1,2 @@
+# Miscellaneaous
+* Bootrom is contained in SoC and tries to boot BOOT1 at 0x00000000 from SPI flash. If it is empty (checksum fails) it will just display "?RO". If checksum succeds it will display ?ROM (afterwards it is the code logs.) If the checksum is good but it is not executable it will stay on "?ROM".
